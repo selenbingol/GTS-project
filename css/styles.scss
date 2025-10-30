@@ -1,0 +1,65 @@
+
+$primary-color: #3498db;
+$secondary-color: #2ecc71;
+$dark-color: #2c3e50;
+$light-color: #ecf0f1;
+
+// Navbar stilini özelleştirme
+.navbar {
+    background-color: $dark-color;
+    .navbar-brand {
+        font-size: 1.8rem;
+        font-weight: bold;
+    }
+    .navbar-nav .nav-link {
+        color: $light-color !important;
+        font-size: 1.1rem;
+        &:hover {
+            color: $secondary-color !important;
+        }
+    }
+}
+
+// Hero Section - Büyük başlık
+h1.text-primary {
+    color: $primary-color;
+    font-size: 3.5rem;
+    font-weight: bold;
+}
+
+// Buton stilleri
+.btn-success {
+    background-color: $secondary-color;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: darken($secondary-color, 10%);
+    }
+}
+
+// Features Section
+h3 {
+    font-size: 1.8rem;
+    color: $dark-color;
+    font-weight: bold;
+}
+
+p {
+    color: $dark-color;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+// Genel Stil
+body {
+    background-color: #f4f6f7;
+    font-family: 'Arial', sans-serif;
+    color: $dark-color;
+}
+
+.container {
+    max-width: 1200px;
+}
